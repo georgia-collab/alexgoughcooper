@@ -1,0 +1,6 @@
+# Regenerable caches, no need to version these
+.media-cache/
+.next/
+
+# macOS
+.DS_Store
